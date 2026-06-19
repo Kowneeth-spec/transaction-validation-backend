@@ -1,0 +1,11 @@
+﻿Metric,Value
+Session ID,20260619_072606_4cbe6d5b
+Generated At,2026-06-19T07:26:06.610521+00:00
+Source File,test_orders.csv
+Schema,order
+Total Records,41
+Valid Records,37
+Invalid Records,4
+Duplicate Records,2
+Validation Rate,90.24%
+Duration (s),0.021

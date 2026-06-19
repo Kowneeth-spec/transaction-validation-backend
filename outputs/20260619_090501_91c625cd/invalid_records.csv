@@ -1,0 +1,13 @@
+﻿orderid,orderdate,customername,customeremail,customercountry,customerphone,shippingaddress,orderstatus,productid,productname,productcategory,unitprice,quantity,linetotal,paymentmode,paymentstatus,transactionid,currencycode
+ORD100004,not-a-date,Customer_4,customer4@example.com,Singapore,73691241,"117 Main Street, Singapore",Completed,P1003,Running Shoes,Footwear,65.0,4,260.0,Debit Card,Success,TXN900004,USD
+ORD100043,not-a-date,Customer_43,customer43@example.com,India,5130248169768,"403 Main Street, India",Refunded,P1006,Office Chair,Furniture,120.0,1,120.0,Debit Card,Pending,TXN900043,INR
+ORD100084,2024-02-30 10:00:00,Customer_84,customer84@example.com,Singapore,26520224,"255 Main Street, Singapore",Pending,P1001,Wireless Mouse,Electronics,25.99,3,77.97,Debit Card,Pending,TXN900084,SGD
+ORD100098,13-13-2024,Customer_98,customer98@example.com,USA,7808696735,"84 Main Street, USA",Cancelled,P1006,Office Chair,Furniture,120.0,2,240.0,Cash on Delivery,Pending,TXN900098,SGD
+ORD100132,2024-02-30 10:00:00,Customer_132,customer132@example.com,UK,7073173374,"470 Main Street, UK",Failed,P1006,Office Chair,Furniture,120.0,3,360.0,Net Banking,Pending,TXN900132,USD
+ORD100134,2024-02-30 10:00:00,Customer_134,customer134@example.com,USA,7333396312,"26 Main Street, USA",Pending,P1003,Running Shoes,Footwear,65.0,2,130.0,Credit Card,Failed,TXN900134,GBP
+ORD100139,2024-02-30 10:00:00,Customer_139,customer139@example.com,UK,8926648652,"273 Main Street, UK",Refunded,P1008,Backpack,Accessories,34.4,4,137.6,Credit Card,Success,TXN900139,GBP
+ORD100146,2024-02-30 10:00:00,Customer_146,customer146@example.com,UK,3962262568,"252 Main Street, UK",Cancelled,P1002,Bluetooth Speaker,Electronics,49.5,1,49.5,Credit Card,Failed,TXN900146,AUD
+ORD100162,2024-02-30 10:00:00,Customer_162,customer162@example.com,India,14744658,"166 Main Street, India",Completed,P1008,Backpack,Accessories,34.4,1,34.4,Net Banking,Failed,TXN900162,AUD
+ORD100171,13-13-2024,Customer_171,customer171example.com,USA,7119640538,"355 Main Street, USA",Cancelled,P1005,Yoga Mat,Fitness,22.75,2,45.5,Net Banking,Pending,TXN900171,MYR
+ORD100176,not-a-date,Customer_176,customer176@example.com,Singapore,71093690,"181 Main Street, Singapore",Completed,P1003,Running Shoes,Footwear,65.0,3,195.0,PayPal,Failed,TXN900176,MYR
+ORD100188,not-a-date,Customer_188,customer188@example.com,Australia,769891113,"382 Main Street, Australia",Pending,P1008,Backpack,Accessories,34.4,5,172.0,Wallet,Failed,TXN900188,USD

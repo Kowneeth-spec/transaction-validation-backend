@@ -1,0 +1,221 @@
+OrderID,OrderDate,CustomerName,CustomerEmail,CustomerCountry,CustomerPhone,ShippingAddress,OrderStatus,ProductID,ProductName,ProductCategory,UnitPrice,Quantity,LineTotal,PaymentMode,PaymentStatus,TransactionID,CurrencyCode
+ORD100001,2024-06-10 08:49:27,Customer_1,customer1@example.com,Singapore,20797888,"92 Main Street, Singapore",Completed,P1008,Backpack,Accessories,34.4,5,172.0,Net Banking,Failed,TXN900001,GBP
+ORD100002,2024-03-15 14:10:33,Customer_2,customer2@example.com,Singapore,89538980,"247 Main Street, Singapore",Failed,P1001,Wireless Mouse,Electronics,25.99,4,103.96,Net Banking,Success,TXN900002,MYR
+ORD100003,2024-12-06 04:12:50,Customer_3,customer3@example.com,UK,6347759984,"268 Main Street, UK",Completed,P1008,Backpack,Accessories,34.4,5,172.0,Credit Card,Success,TXN900003,INR
+ORD100004,not-a-date,Customer_4,customer4@example.com,Singapore,73691241,"117 Main Street, Singapore",Completed,P1003,Running Shoes,Footwear,65.0,4,260.0,Debit Card,Success,TXN900004,USD
+ORD100005,2024-07-06 04:03:37,Customer_5,customer5@example.com,USA,2885937249,"306 Main Street, USA",Completed,P1008,Backpack,Accessories,34.4,1,34.4,UPI,Failed,TXN900005,AUD
+ORD100006,2024-07-04 16:06:33,Customer_6,customer6@example.com,Malaysia,145350361,"114 Main Street, Malaysia",Failed,P1001,Wireless Mouse,Electronics,25.99,4,103.96,Wallet,Failed,TXN900006,GBP
+ORD100007,2024-11-17 15:27:56,Customer_7,customer7example.com,Australia,308294236,"120 Main Street, Australia",Failed,P1002,Bluetooth Speaker,Electronics,49.5,1,49.5,Net Banking,Success,TXN900007,USD
+ORD100008,2024-02-11 19:54:53,Customer_8,customer8@example.com,Singapore,57125795,"228 Main Street, Singapore",Refunded,P1001,Wireless Mouse,Electronics,25.99,1,25.99,Net Banking,Pending,TXN900008,MYR
+ORD100009,2024-02-22 03:25:42,Customer_9,customer9@example.com,Malaysia,603741992,"356 Main Street, Malaysia",Failed,P1003,Running Shoes,Footwear,65.0,5,325.0,UPI,Success,TXN900009,GBP
+ORD100010,2024-11-17 13:51:13,Customer_10,customer10example.com,UK,3171449024,"473 Main Street, UK",Failed,P1007,Coffee Maker,Appliances,89.99,4,359.96,PayPal,Success,TXN900010,MYR
+ORD100011,2024-06-16 05:03:15,Customer_11,customer11@example.com,Singapore,71082989,"176 Main Street, Singapore",Cancelled,P1010,Desk Lamp,Furniture,18.6,4,74.4,PayPal,Success,TXN900011,GBP
+ORD100012,2024-01-20 13:13:17,Customer_12,customer12@example.com,USA,3766162020,"174 Main Street, USA",Refunded,P1007,Coffee Maker,Appliances,89.99,5,449.95,UPI,Pending,TXN900012,GBP
+ORD100013,2024-12-23 21:50:34,Customer_13,customer13@example.com,USA,5665750442,"346 Main Street, USA",Completed,P1004,Cotton T-Shirt,Apparel,15.25,5,76.25,Cash on Delivery,Success,TXN900013,INR
+ORD100014,2024-10-08 12:22:52,Customer_14,customer14@example.com,USA,1654270536,"211 Main Street, USA",Cancelled,P1010,Desk Lamp,Furniture,18.6,3,55.8,Debit Card,Pending,TXN900014,AUD
+ORD100015,2024-02-22 14:14:09,Customer_15,customer15@example.com,Malaysia,3835538,"206 Main Street, Malaysia",Pending,P1008,Backpack,Accessories,34.4,2,68.8,Wallet,Pending,TXN900015,INR
+ORD100016,2024-12-25 07:45:05,Customer_16,customer16@example.com,Australia,677156488,"375 Main Street, Australia",Completed,P1005,Yoga Mat,Fitness,22.75,2,45.5,Debit Card,Success,TXN900016,AUD
+ORD100017,2024-06-26 06:37:44,Customer_17,customer17@example.com,Singapore,92423200,"242 Main Street, Singapore",Completed,P1008,Backpack,Accessories,34.4,1,34.4,PayPal,Success,TXN900017,MYR
+ORD100018,2024-06-18 00:09:04,Customer_18,customer18@example.com,USA,8137301975,"74 Main Street, USA",Cancelled,P1006,Office Chair,Furniture,120.0,3,360.0,UPI,Success,TXN900018,USD
+ORD100019,2024-09-17 04:08:15,Customer_19,customer19@example.com,Singapore,016895,"117 Main Street, Singapore",Failed,P1004,Cotton T-Shirt,Apparel,15.25,1,15.25,UPI,Pending,TXN900019,USD
+ORD100020,2024-03-16 20:41:05,Customer_20,customer20@example.com,Singapore,27446844,"223 Main Street, Singapore",Refunded,P1005,Yoga Mat,Fitness,22.75,3,68.25,Credit Card,Failed,TXN900020,GBP
+ORD100021,2024-09-12 06:31:29,Customer_21,customer21@example.com,USA,0786940575,"140 Main Street, USA",Refunded,P1001,Wireless Mouse,Electronics,25.99,4,103.96,Wallet,Failed,TXN900021,INR
+ORD100022,2024-09-19 02:01:25,Customer_22,customer22@example.com,USA,546019706,"86 Main Street, USA",Pending,P1005,Yoga Mat,Fitness,22.75,1,22.75,Credit Card,Pending,TXN900022,MYR
+ORD100023,2024-06-07 20:33:53,Customer_23,customer23@example.com,UK,2575171994,"99 Main Street, UK",Cancelled,P1008,Backpack,Accessories,34.4,4,137.6,PayPal,Pending,TXN900023,SGD
+ORD100024,2024-01-11 06:54:10,Customer_24,customer24@example.com,Singapore,70193637,"300 Main Street, Singapore",Refunded,P1004,Cotton T-Shirt,Apparel,15.25,1,15.25,Cash on Delivery,Success,TXN900024,USD
+ORD100025,2024-03-12 15:12:54,Customer_25,customer25@example.com,Singapore,60893662,"397 Main Street, Singapore",Cancelled,P1008,Backpack,Accessories,34.4,2,68.8,PayPal,Failed,TXN900025,AUD
+ORD100026,2024-08-12 08:14:37,Customer_26,customer26@example.com,UK,1192832344,"238 Main Street, UK",Failed,P1010,Desk Lamp,Furniture,18.6,1,18.6,Cash on Delivery,Pending,TXN900026,AUD
+ORD100027,2024-07-02 17:07:25,Customer_27,customer27@example.com,Australia,665880957,"430 Main Street, Australia",Pending,P1006,Office Chair,Furniture,120.0,5,600.0,Credit Card,Success,TXN900027,AUD
+ORD100028,2024-08-14 02:10:21,Customer_28,customer28@example.com,USA,0738026891,"148 Main Street, USA",Failed,P1001,Wireless Mouse,Electronics,25.99,3,77.97,UPI,Success,TXN900028,AUD
+ORD100029,,Customer_29,customer29@example.com,India,7105341892920,"464 Main Street, India",Pending,P1010,Desk Lamp,Furniture,18.6,4,74.4,Net Banking,Success,TXN900029,GBP
+ORD100030,2024-04-07 02:01:36,Customer_30,customer30@example.com,Australia,579866656,"258 Main Street, Australia",Refunded,P1001,Wireless Mouse,Electronics,25.99,3,77.97,Wallet,Success,TXN900030,INR
+ORD100031,2024-07-24 06:14:54,Customer_31,customer31@example.com,Australia,39277067946,"432 Main Street, Australia",Refunded,P1001,Wireless Mouse,Electronics,25.99,3,77.97,Net Banking,Success,TXN900031,INR
+ORD100032,2024-07-05 05:34:42,Customer_32,customer32@example.com,USA,4626237523,"322 Main Street, USA",Pending,P1002,Bluetooth Speaker,Electronics,49.5,1,49.5,PayPal,Failed,TXN900032,AUD
+ORD100033,2024-03-22 22:21:18,Customer_33,customer33@example.com,USA,4863166559,"304 Main Street, USA",Cancelled,P1001,Wireless Mouse,Electronics,25.99,1,25.99,Debit Card,Pending,TXN900033,GBP
+ORD100034,2024-08-09 11:11:14,Customer_34,customer34@example.com,USA,3638183856,"423 Main Street, USA",Refunded,P1005,Yoga Mat,Fitness,22.75,1,22.75,Cash on Delivery,Pending,TXN900034,SGD
+ORD100035,2024-12-21 17:25:07,Customer_35,customer35@example.com,Singapore,95847867,"216 Main Street, Singapore",Refunded,P1008,Backpack,Accessories,34.4,4,137.6,Wallet,Pending,TXN900035,GBP
+ORD100036,2024-11-25 05:14:07,Customer_36,customer36@example.com,UK,1518295316,"126 Main Street, UK",Cancelled,P1008,Backpack,Accessories,34.4,3,103.2,Credit Card,Success,TXN900036,MYR
+ORD100037,2024-04-04 02:13:19,Customer_37,customer37@example.com,UK,7910772340,"477 Main Street, UK",Completed,P1006,Office Chair,Furniture,120.0,3,360.0,Credit Card,Success,TXN900037,GBP
+ORD100038,2024-04-06 07:57:08,Customer_38,customer38@example.com,Singapore,40090473,"166 Main Street, Singapore",Failed,P1010,Desk Lamp,Furniture,18.6,1,18.6,Credit Card,Failed,TXN900038,SGD
+ORD100039,2024-02-14 16:23:47,Customer_39,customer39@example.com,Singapore,3290531,"237 Main Street, Singapore",Failed,P1005,Yoga Mat,Fitness,22.75,2,45.5,Net Banking,Pending,TXN900039,AUD
+ORD100040,2024-07-14 13:33:34,Customer_40,customer40@example.com,Malaysia,880488126,"133 Main Street, Malaysia",Completed,P1002,Bluetooth Speaker,Electronics,49.5,5,247.5,Debit Card,Failed,TXN900040,INR
+ORD100041,2024-07-14 01:38:54,Customer_41,customer41@example.com,Malaysia,266449745,"240 Main Street, Malaysia",Refunded,P1010,Desk Lamp,Furniture,18.6,4,74.4,Net Banking,Pending,TXN900041,GBP
+ORD100042,2024-08-13 02:34:09,Customer_42,customer42@example.com,Singapore,69216752,"63 Main Street, Singapore",Completed,P1007,Coffee Maker,Appliances,89.99,5,449.95,Credit Card,Pending,TXN900042,USD
+ORD100043,not-a-date,Customer_43,customer43@example.com,India,5130248169768,"403 Main Street, India",Refunded,P1006,Office Chair,Furniture,120.0,1,120.0,Debit Card,Pending,TXN900043,INR
+ORD100044,2024-12-02 09:50:17,Customer_44,customer44@example.com,Singapore,44395653,"424 Main Street, Singapore",Refunded,P1001,Wireless Mouse,Electronics,25.99,4,103.96,Debit Card,Success,TXN900044,SGD
+ORD100045,2024-01-21 08:42:03,Customer_45,customer45@example.com,Singapore,85164583,"163 Main Street, Singapore",Failed,P1003,Running Shoes,Footwear,65.0,1,65.0,Net Banking,Pending,TXN900045,GBP
+ORD100046,2024-12-21 05:44:39,Customer_46,customer46@example.com,UK,1249137256,"60 Main Street, UK",Completed,P1003,Running Shoes,Footwear,65.0,5,325.0,Cash on Delivery,Failed,TXN900046,INR
+ORD100047,2024-10-16 01:06:22,Customer_47,customer47@example.com,UK,2928809913,"335 Main Street, UK",Completed,P1009,Smart Watch,Electronics,150.0,1,150.0,Cash on Delivery,Failed,TXN900047,AUD
+ORD100048,2024-06-17 11:49:34,Customer_48,customer48@example.com,Australia,939292754,"294 Main Street, Australia",Refunded,P1006,Office Chair,Furniture,120.0,1,120.0,Wallet,Failed,TXN900048,MYR
+ORD100049,2024-04-18 21:51:56,Customer_49,customer49@example.com,Singapore,04630555,"116 Main Street, Singapore",Cancelled,P1001,Wireless Mouse,Electronics,25.99,3,77.97,PayPal,Success,TXN900049,AUD
+ORD100050,2024-10-18 20:55:32,Customer_50,customer50@example.com,Singapore,88683244,"79 Main Street, Singapore",Cancelled,P1005,Yoga Mat,Fitness,22.75,4,91.0,Wallet,Success,TXN900050,SGD
+ORD100051,2024-08-01 13:25:08,Customer_51,customer51@example.com,Singapore,25376144,"450 Main Street, Singapore",Cancelled,P1003,Running Shoes,Footwear,65.0,2,130.0,Credit Card,Success,TXN900051,GBP
+ORD100052,2024-09-11 13:56:03,Customer_52,customer52@example.com,UK,0719522141,"487 Main Street, UK",Failed,P1004,Cotton T-Shirt,Apparel,15.25,3,45.75,Credit Card,Pending,TXN900052,GBP
+ORD100053,2024-11-22 15:53:20,Customer_53,customer53@example.com,Australia,220779133,"200 Main Street, Australia",Cancelled,P1007,Coffee Maker,Appliances,89.99,3,269.97,UPI,Pending,TXN900053,MYR
+ORD100054,2024-07-03 11:58:28,Customer_54,customer54@example.com,Malaysia,189244988,"224 Main Street, Malaysia",Cancelled,P1006,Office Chair,Furniture,120.0,1,120.0,Cash on Delivery,Pending,TXN900054,AUD
+ORD100055,2024-03-08 07:53:57,Customer_55,customer55@example.com,UK,1906369054,"464 Main Street, UK",Failed,P1005,Yoga Mat,Fitness,22.75,2,45.5,Credit Card,Pending,TXN900055,SGD
+ORD100056,2024-01-17 15:40:36,Customer_56,customer56@example.com,Australia,458699428,"226 Main Street, Australia",Pending,P1007,Coffee Maker,Appliances,89.99,1,89.99,Debit Card,Pending,TXN900056,MYR
+ORD100057,2024-02-20 06:44:33,Customer_57,customer57example.com,Malaysia,573938744,"329 Main Street, Malaysia",Cancelled,P1006,Office Chair,Furniture,120.0,1,120.0,UPI,Failed,TXN900057,GBP
+ORD100058,2024-11-17 01:11:00,Customer_58,customer58@example.com,UK,64397870174,"342 Main Street, UK",Cancelled,P1008,Backpack,Accessories,34.4,2,68.8,UPI,Pending,TXN900058,MYR
+ORD100059,2024-01-16 13:44:06,Customer_59,customer59@example.com,India,5153467558,"392 Main Street, India",Pending,P1003,Running Shoes,Footwear,65.0,5,325.0,PayPal,Failed,TXN900059,USD
+ORD100060,2024-04-03 05:06:53,Customer_60,customer60@example.com,UK,0870508161,"416 Main Street, UK",Pending,P1010,Desk Lamp,Furniture,18.6,3,55.8,Net Banking,Success,TXN900060,SGD
+ORD100061,2024-12-18 05:16:10,Customer_61,customer61@example.com,USA,8537624867,"301 Main Street, USA",Refunded,P1010,Desk Lamp,Furniture,18.6,1,18.6,Wallet,Pending,TXN900061,INR
+ORD100062,2024-07-20 09:02:57,Customer_62,customer62example.com,Australia,708986445,"88 Main Street, Australia",Failed,P1007,Coffee Maker,Appliances,89.99,4,359.96,Wallet,Success,TXN900062,GBP
+ORD100063,2024-08-27 01:01:12,Customer_63,customer63@example.com,USA,7598704940,"383 Main Street, USA",Pending,P1008,Backpack,Accessories,34.4,2,68.8,Debit Card,Failed,TXN900063,GBP
+ORD100064,2024-03-13 15:53:02,Customer_64,customer64@example.com,Malaysia,11830679516,"468 Main Street, Malaysia",Failed,P1003,Running Shoes,Footwear,65.0,1,65.0,Debit Card,Success,TXN900064,INR
+ORD100065,2024-01-13 14:10:37,Customer_65,customer65@example.com,UK,8988473504,"280 Main Street, UK",Completed,P1006,Office Chair,Furniture,120.0,5,600.0,Cash on Delivery,Failed,TXN900065,AUD
+ORD100066,2024-07-10 17:29:11,Customer_66,customer66@example.com,India,4373041675,"369 Main Street, India",Completed,P1004,Cotton T-Shirt,Apparel,15.25,2,30.5,UPI,Failed,TXN900066,AUD
+ORD100067,2024-11-10 19:35:15,Customer_67,customer67@example.com,Australia,881109482,"407 Main Street, Australia",Failed,P1010,Desk Lamp,Furniture,18.6,2,37.2,Cash on Delivery,Failed,TXN900067,USD
+ORD100068,2024-07-01 10:07:18,Customer_68,customer68@example.com,Malaysia,697285263,"257 Main Street, Malaysia",Failed,P1010,Desk Lamp,Furniture,18.6,5,93.0,UPI,Failed,TXN900068,GBP
+ORD100069,2024-02-03 14:44:31,Customer_69,customer69@example.com,Malaysia,887417947,"390 Main Street, Malaysia",Completed,P1005,Yoga Mat,Fitness,22.75,5,113.75,Wallet,Pending,TXN900069,SGD
+ORD100070,2024-07-07 11:40:24,Customer_70,customer70@example.com,UK,5706154908,"31 Main Street, UK",Completed,P1006,Office Chair,Furniture,120.0,5,600.0,UPI,Success,TXN900070,USD
+ORD100071,2024-05-18 19:56:12,Customer_71,customer71@example.com,USA,7374806605440,"207 Main Street, USA",Cancelled,P1007,Coffee Maker,Appliances,89.99,1,89.99,Wallet,Success,TXN900071,INR
+ORD100072,2024-05-03 18:59:50,Customer_72,customer72@example.com,Malaysia,286462562,"388 Main Street, Malaysia",Failed,P1004,Cotton T-Shirt,Apparel,15.25,1,15.25,UPI,Pending,TXN900072,AUD
+ORD100073,2024-03-10 14:33:04,Customer_73,customer73@example.com,India,4083304952,"442 Main Street, India",Pending,P1001,Wireless Mouse,Electronics,25.99,3,77.97,Credit Card,Pending,TXN900073,USD
+ORD100074,2024-04-13 09:08:08,Customer_74,customer74@example.com,Australia,9910596440,"390 Main Street, Australia",Completed,P1007,Coffee Maker,Appliances,89.99,3,269.97,UPI,Success,TXN900074,USD
+ORD100075,2024-08-26 16:54:02,Customer_75,customer75@example.com,Singapore,34186137,"327 Main Street, Singapore",Pending,P1003,Running Shoes,Footwear,65.0,3,195.0,Net Banking,Success,TXN900075,USD
+ORD100076,2024-08-11 01:25:38,Customer_76,customer76@example.com,Malaysia,452502133,"415 Main Street, Malaysia",Cancelled,P1001,Wireless Mouse,Electronics,25.99,5,129.95,Cash on Delivery,Failed,TXN900076,GBP
+ORD100077,2024-05-24 00:17:34,Customer_77,customer77@example.com,Singapore,49160697,"291 Main Street, Singapore",Completed,P1005,Yoga Mat,Fitness,22.75,1,22.75,Credit Card,Pending,TXN900077,USD
+ORD100078,2024-11-23 02:04:02,Customer_78,customer78@example.com,Singapore,73463339,"152 Main Street, Singapore",Pending,P1002,Bluetooth Speaker,Electronics,49.5,4,198.0,Credit Card,Success,TXN900078,AUD
+ORD100079,,Customer_79,customer79@example.com,India,6569973175,"389 Main Street, India",Refunded,P1004,Cotton T-Shirt,Apparel,15.25,4,61.0,Debit Card,Failed,TXN900079,SGD
+ORD100080,,Customer_80,customer80@example.com,Malaysia,779442168,"243 Main Street, Malaysia",Cancelled,P1008,Backpack,Accessories,34.4,4,137.6,Debit Card,Pending,TXN900080,SGD
+ORD100081,2024-09-18 15:10:28,Customer_81,customer81@example.com,Malaysia,548761467,"189 Main Street, Malaysia",Pending,P1007,Coffee Maker,Appliances,89.99,3,269.97,Debit Card,Failed,TXN900081,MYR
+ORD100082,2024-08-17 11:52:29,Customer_82,customer82@example.com,USA,4795199800,"129 Main Street, USA",Failed,P1004,Cotton T-Shirt,Apparel,15.25,2,30.5,Net Banking,Pending,TXN900082,MYR
+ORD100083,2024-09-17 10:49:09,Customer_83,customer83@example.com,Australia,526371661,"166 Main Street, Australia",Cancelled,P1006,Office Chair,Furniture,120.0,1,120.0,UPI,Failed,TXN900083,INR
+ORD100084,2024-02-30 10:00:00,Customer_84,customer84@example.com,Singapore,26520224,"255 Main Street, Singapore",Pending,P1001,Wireless Mouse,Electronics,25.99,3,77.97,Debit Card,Pending,TXN900084,SGD
+ORD100085,2024-01-25 14:21:23,Customer_85,customer85@example.com,Malaysia,1616466,"365 Main Street, Malaysia",Refunded,P1006,Office Chair,Furniture,120.0,3,360.0,Net Banking,Pending,TXN900085,AUD
+ORD100086,2024-01-18 10:30:16,Customer_86,customer86@example.com,India,1958167828,"351 Main Street, India",Failed,P1001,Wireless Mouse,Electronics,25.99,2,51.98,Wallet,Success,TXN900086,GBP
+ORD100087,2024-09-06 14:04:31,Customer_87,customer87example.com,Singapore,01674772,"337 Main Street, Singapore",Refunded,P1003,Running Shoes,Footwear,65.0,1,65.0,Net Banking,Pending,TXN900087,MYR
+ORD100088,2024-05-17 10:02:52,Customer_88,customer88@example.com,USA,8601354540,"143 Main Street, USA",Cancelled,P1005,Yoga Mat,Fitness,22.75,3,68.25,Net Banking,Pending,TXN900088,GBP
+ORD100089,2024-12-17 08:38:54,Customer_89,customer89@example.com,UK,8273261528,"317 Main Street, UK",Completed,P1005,Yoga Mat,Fitness,22.75,4,91.0,Cash on Delivery,Failed,TXN900089,INR
+ORD100090,2024-11-18 04:55:02,Customer_90,customer90@example.com,UK,0138190957,"412 Main Street, UK",Pending,P1004,Cotton T-Shirt,Apparel,15.25,5,76.25,PayPal,Failed,TXN900090,INR
+ORD100091,2024-06-03 20:28:37,Customer_91,customer91@example.com,UK,9649249236,"210 Main Street, UK",Failed,P1001,Wireless Mouse,Electronics,25.99,1,25.99,Debit Card,Failed,TXN900091,GBP
+ORD100092,2024-03-04 21:24:51,Customer_92,customer92@example.com,Australia,643685707,"216 Main Street, Australia",Refunded,P1003,Running Shoes,Footwear,65.0,5,325.0,Wallet,Success,TXN900092,USD
+ORD100093,2024-04-17 06:23:03,Customer_93,customer93example.com,Australia,136701097,"164 Main Street, Australia",Failed,P1005,Yoga Mat,Fitness,22.75,2,45.5,Net Banking,Failed,TXN900093,GBP
+ORD100094,2024-03-19 20:25:20,Customer_94,customer94@example.com,Malaysia,83239110665,"30 Main Street, Malaysia",Completed,P1009,Smart Watch,Electronics,150.0,4,600.0,PayPal,Success,TXN900094,INR
+ORD100095,2024-03-11 18:09:33,Customer_95,customer95@example.com,India,8466385530,"142 Main Street, India",Completed,P1003,Running Shoes,Footwear,65.0,5,325.0,Credit Card,Pending,TXN900095,AUD
+ORD100096,2024-03-05 19:05:20,Customer_96,customer96example.com,Malaysia,127332366,"136 Main Street, Malaysia",Failed,P1009,Smart Watch,Electronics,150.0,5,750.0,UPI,Success,TXN900096,SGD
+ORD100097,2024-06-10 06:48:48,Customer_97,customer97@example.com,Australia,4924387663,"290 Main Street, Australia",Cancelled,P1003,Running Shoes,Footwear,65.0,2,130.0,UPI,Success,TXN900097,INR
+ORD100098,13-13-2024,Customer_98,customer98@example.com,USA,7808696735,"84 Main Street, USA",Cancelled,P1006,Office Chair,Furniture,120.0,2,240.0,Cash on Delivery,Pending,TXN900098,SGD
+ORD100099,,Customer_99,customer99@example.com,India,1228569245,"43 Main Street, India",Failed,P1007,Coffee Maker,Appliances,89.99,3,269.97,Net Banking,Success,TXN900099,SGD
+ORD100100,2024-05-09 19:57:37,Customer_100,customer100@example.com,Malaysia,451414364,"91 Main Street, Malaysia",Cancelled,P1002,Bluetooth Speaker,Electronics,49.5,1,49.5,PayPal,Pending,TXN900100,AUD
+ORD100101,2024-05-15 05:26:58,Customer_101,customer101@example.com,India,3500530339,"208 Main Street, India",Cancelled,P1009,Smart Watch,Electronics,150.0,3,450.0,Wallet,Pending,TXN900101,MYR
+ORD100102,2024-04-18 04:47:05,Customer_102,customer102@example.com,Singapore,20072532,"306 Main Street, Singapore",Cancelled,P1010,Desk Lamp,Furniture,18.6,5,93.0,Credit Card,Failed,TXN900102,MYR
+ORD100103,2024-12-09 10:17:46,Customer_103,customer103@example.com,USA,2394773006,"293 Main Street, USA",Pending,P1008,Backpack,Accessories,34.4,4,137.6,Debit Card,Success,TXN900103,INR
+ORD100104,2024-09-13 06:13:51,Customer_104,customer104example.com,UK,8370124991826,"203 Main Street, UK",Completed,P1009,Smart Watch,Electronics,150.0,2,300.0,Cash on Delivery,Failed,TXN900104,AUD
+ORD100105,2024-03-06 01:19:37,Customer_105,customer105@example.com,USA,025992885297,"88 Main Street, USA",Pending,P1007,Coffee Maker,Appliances,89.99,5,449.95,Credit Card,Pending,TXN900105,USD
+ORD100106,,Customer_106,customer106@example.com,UK,3256817750,"420 Main Street, UK",Failed,P1006,Office Chair,Furniture,120.0,4,480.0,Debit Card,Success,TXN900106,INR
+ORD100107,2024-11-20 09:06:14,Customer_107,customer107@example.com,India,122008404,"61 Main Street, India",Failed,P1006,Office Chair,Furniture,120.0,4,480.0,UPI,Success,TXN900107,USD
+ORD100108,2024-09-09 00:17:06,Customer_108,customer108@example.com,India,8119706401,"158 Main Street, India",Completed,P1010,Desk Lamp,Furniture,18.6,4,74.4,UPI,Pending,TXN900108,INR
+ORD100109,2024-01-12 04:26:08,Customer_109,customer109@example.com,Malaysia,2070571064,"121 Main Street, Malaysia",Pending,P1002,Bluetooth Speaker,Electronics,49.5,5,247.5,Credit Card,Failed,TXN900109,USD
+ORD100110,2024-01-19 09:17:43,Customer_110,customer110@example.com,UK,11066774282,"131 Main Street, UK",Cancelled,P1007,Coffee Maker,Appliances,89.99,4,359.96,UPI,Pending,TXN900110,GBP
+ORD100111,2024-09-02 23:16:10,Customer_111,customer111@example.com,Singapore,31794512,"299 Main Street, Singapore",Completed,P1009,Smart Watch,Electronics,150.0,3,450.0,Debit Card,Success,TXN900111,SGD
+ORD100112,2024-05-13 14:19:33,Customer_112,customer112@example.com,India,6172551433,"21 Main Street, India",Pending,P1010,Desk Lamp,Furniture,18.6,1,18.6,Cash on Delivery,Success,TXN900112,INR
+ORD100113,2024-04-06 05:55:52,Customer_113,customer113example.com,UK,1365938475,"348 Main Street, UK",Refunded,P1007,Coffee Maker,Appliances,89.99,4,359.96,UPI,Pending,TXN900113,SGD
+ORD100114,2024-10-02 11:44:29,Customer_114,customer114@example.com,India,6281080949,"219 Main Street, India",Cancelled,P1006,Office Chair,Furniture,120.0,1,120.0,UPI,Failed,TXN900114,USD
+ORD100115,2024-04-17 15:00:47,Customer_115,customer115@example.com,Singapore,99506251,"13 Main Street, Singapore",Pending,P1010,Desk Lamp,Furniture,18.6,4,74.4,Cash on Delivery,Pending,TXN900115,AUD
+ORD100116,2024-06-23 14:26:00,Customer_116,customer116@example.com,Singapore,20472555,"67 Main Street, Singapore",Refunded,P1005,Yoga Mat,Fitness,22.75,5,113.75,Net Banking,Failed,TXN900116,INR
+ORD100117,2024-11-15 09:30:14,Customer_117,customer117@example.com,Australia,665421189,"56 Main Street, Australia",Refunded,P1001,Wireless Mouse,Electronics,25.99,4,103.96,Credit Card,Failed,TXN900117,MYR
+ORD100118,2024-12-04 15:52:04,Customer_118,customer118@example.com,USA,1098689366,"130 Main Street, USA",Pending,P1001,Wireless Mouse,Electronics,25.99,3,77.97,Wallet,Pending,TXN900118,USD
+ORD100119,2024-08-01 10:43:49,Customer_119,customer119@example.com,Australia,253718801,"374 Main Street, Australia",Cancelled,P1006,Office Chair,Furniture,120.0,4,480.0,Net Banking,Success,TXN900119,GBP
+ORD100120,2024-11-08 19:47:38,Customer_120,customer120@example.com,UK,1128301225,"433 Main Street, UK",Cancelled,P1005,Yoga Mat,Fitness,22.75,3,68.25,PayPal,Success,TXN900120,INR
+ORD100121,2024-11-23 00:24:12,Customer_121,customer121@example.com,UK,45698468457,"353 Main Street, UK",Cancelled,P1007,Coffee Maker,Appliances,89.99,1,89.99,UPI,Success,TXN900121,MYR
+ORD100122,2024-07-25 16:56:20,Customer_122,customer122example.com,UK,04039888728,"194 Main Street, UK",Completed,P1002,Bluetooth Speaker,Electronics,49.5,5,247.5,Debit Card,Failed,TXN900122,MYR
+ORD100123,2024-07-09 11:08:50,Customer_123,customer123@example.com,USA,8943300728,"85 Main Street, USA",Failed,P1007,Coffee Maker,Appliances,89.99,2,179.98,Credit Card,Pending,TXN900123,INR
+ORD100124,2024-06-14 22:19:30,Customer_124,customer124@example.com,Singapore,03786847,"235 Main Street, Singapore",Failed,P1003,Running Shoes,Footwear,65.0,1,65.0,Credit Card,Success,TXN900124,AUD
+ORD100125,2024-08-28 21:04:12,Customer_125,customer125@example.com,Malaysia,570224139,"449 Main Street, Malaysia",Completed,P1006,Office Chair,Furniture,120.0,5,600.0,Debit Card,Pending,TXN900125,GBP
+ORD100126,2024-01-20 11:04:36,Customer_126,customer126@example.com,UK,3969849670,"265 Main Street, UK",Completed,P1010,Desk Lamp,Furniture,18.6,3,55.8,Wallet,Failed,TXN900126,AUD
+ORD100127,2024-11-07 17:55:54,Customer_127,customer127@example.com,Singapore,58897233,"446 Main Street, Singapore",Cancelled,P1008,Backpack,Accessories,34.4,5,172.0,Cash on Delivery,Pending,TXN900127,AUD
+ORD100128,2024-10-02 13:28:50,Customer_128,customer128@example.com,USA,4139624848,"133 Main Street, USA",Failed,P1009,Smart Watch,Electronics,150.0,4,600.0,PayPal,Pending,TXN900128,MYR
+ORD100129,2024-01-01 18:40:01,Customer_129,customer129@example.com,Australia,233534051,"32 Main Street, Australia",Completed,P1005,Yoga Mat,Fitness,22.75,5,113.75,Debit Card,Pending,TXN900129,INR
+ORD100130,2024-09-15 16:12:17,Customer_130,customer130@example.com,Australia,433230166,"13 Main Street, Australia",Failed,P1003,Running Shoes,Footwear,65.0,5,325.0,UPI,Success,TXN900130,INR
+ORD100131,2024-10-13 20:47:36,Customer_131,customer131@example.com,UK,4789332899412,"16 Main Street, UK",Cancelled,P1001,Wireless Mouse,Electronics,25.99,5,129.95,Net Banking,Success,TXN900131,USD
+ORD100132,2024-02-30 10:00:00,Customer_132,customer132@example.com,UK,7073173374,"470 Main Street, UK",Failed,P1006,Office Chair,Furniture,120.0,3,360.0,Net Banking,Pending,TXN900132,USD
+ORD100133,2024-11-03 13:32:55,Customer_133,customer133@example.com,India,9921135365,"93 Main Street, India",Pending,P1005,Yoga Mat,Fitness,22.75,2,45.5,PayPal,Success,TXN900133,GBP
+ORD100134,2024-02-30 10:00:00,Customer_134,customer134@example.com,USA,7333396312,"26 Main Street, USA",Pending,P1003,Running Shoes,Footwear,65.0,2,130.0,Credit Card,Failed,TXN900134,GBP
+ORD100135,2024-01-05 14:31:33,Customer_135,customer135@example.com,India,8166075990,"56 Main Street, India",Pending,P1008,Backpack,Accessories,34.4,3,103.2,Credit Card,Pending,TXN900135,GBP
+ORD100136,2024-12-17 06:01:07,Customer_136,customer136@example.com,UK,2653266111,"274 Main Street, UK",Completed,P1003,Running Shoes,Footwear,65.0,2,130.0,Cash on Delivery,Failed,TXN900136,SGD
+ORD100137,2024-12-13 04:04:19,Customer_137,customer137@example.com,Australia,880946491,"385 Main Street, Australia",Failed,P1006,Office Chair,Furniture,120.0,3,360.0,Cash on Delivery,Failed,TXN900137,GBP
+ORD100138,2024-02-03 04:11:59,Customer_138,customer138@example.com,Australia,387784810,"107 Main Street, Australia",Cancelled,P1007,Coffee Maker,Appliances,89.99,5,449.95,Wallet,Failed,TXN900138,USD
+ORD100139,2024-02-30 10:00:00,Customer_139,customer139@example.com,UK,8926648652,"273 Main Street, UK",Refunded,P1008,Backpack,Accessories,34.4,4,137.6,Credit Card,Success,TXN900139,GBP
+ORD100140,2024-08-20 19:33:32,Customer_140,customer140@example.com,Malaysia,819853476,"355 Main Street, Malaysia",Completed,P1008,Backpack,Accessories,34.4,2,68.8,PayPal,Pending,TXN900140,MYR
+ORD100141,2024-03-09 18:23:45,Customer_141,customer141@example.com,Singapore,68596808,"23 Main Street, Singapore",Pending,P1010,Desk Lamp,Furniture,18.6,1,18.6,Wallet,Success,TXN900141,AUD
+ORD100142,2024-03-04 01:46:37,Customer_142,customer142@example.com,UK,5222290325,"103 Main Street, UK",Cancelled,P1002,Bluetooth Speaker,Electronics,49.5,3,148.5,PayPal,Success,TXN900142,MYR
+ORD100143,2024-12-24 10:13:38,Customer_143,customer143@example.com,India,5772628230,"434 Main Street, India",Pending,P1005,Yoga Mat,Fitness,22.75,2,45.5,Debit Card,Pending,TXN900143,MYR
+ORD100144,2024-01-20 02:26:26,Customer_144,customer144@example.com,Malaysia,422027159,"177 Main Street, Malaysia",Refunded,P1003,Running Shoes,Footwear,65.0,3,195.0,Wallet,Pending,TXN900144,SGD
+ORD100145,2024-10-07 15:04:55,Customer_145,customer145example.com,UK,0330789328,"51 Main Street, UK",Cancelled,P1002,Bluetooth Speaker,Electronics,49.5,3,148.5,UPI,Pending,TXN900145,MYR
+ORD100146,2024-02-30 10:00:00,Customer_146,customer146@example.com,UK,3962262568,"252 Main Street, UK",Cancelled,P1002,Bluetooth Speaker,Electronics,49.5,1,49.5,Credit Card,Failed,TXN900146,AUD
+ORD100147,2024-10-11 02:29:21,Customer_147,customer147example.com,Malaysia,962609159,"95 Main Street, Malaysia",Completed,P1005,Yoga Mat,Fitness,22.75,2,45.5,UPI,Failed,TXN900147,MYR
+ORD100148,2024-01-04 21:26:32,Customer_148,customer148@example.com,UK,2710444042,"174 Main Street, UK",Pending,P1005,Yoga Mat,Fitness,22.75,3,68.25,Cash on Delivery,Success,TXN900148,MYR
+ORD100149,2024-10-16 03:51:40,Customer_149,customer149@example.com,UK,59841049,"410 Main Street, UK",Cancelled,P1002,Bluetooth Speaker,Electronics,49.5,2,99.0,Debit Card,Pending,TXN900149,INR
+ORD100150,2024-05-13 12:36:08,Customer_150,customer150example.com,USA,0455579804,"367 Main Street, USA",Pending,P1005,Yoga Mat,Fitness,22.75,5,113.75,Net Banking,Failed,TXN900150,GBP
+ORD100151,2024-06-23 01:59:53,Customer_151,customer151@example.com,India,9314451444,"419 Main Street, India",Pending,P1008,Backpack,Accessories,34.4,1,34.4,Wallet,Failed,TXN900151,SGD
+ORD100152,2024-07-04 09:45:36,Customer_152,customer152@example.com,Singapore,41006679,"477 Main Street, Singapore",Pending,P1004,Cotton T-Shirt,Apparel,15.25,4,61.0,Credit Card,Pending,TXN900152,INR
+ORD100153,2024-02-13 09:25:48,Customer_153,customer153@example.com,India,4657182919,"312 Main Street, India",Completed,P1008,Backpack,Accessories,34.4,2,68.8,PayPal,Success,TXN900153,MYR
+ORD100154,2024-11-19 07:45:43,Customer_154,customer154@example.com,USA,8429232988,"10 Main Street, USA",Failed,P1005,Yoga Mat,Fitness,22.75,1,22.75,Cash on Delivery,Pending,TXN900154,AUD
+ORD100155,2024-06-14 12:49:41,Customer_155,customer155@example.com,USA,6701690698,"409 Main Street, USA",Cancelled,P1001,Wireless Mouse,Electronics,25.99,5,129.95,Net Banking,Success,TXN900155,USD
+ORD100156,2024-08-07 04:19:53,Customer_156,customer156@example.com,Malaysia,336331600,"75 Main Street, Malaysia",Pending,P1003,Running Shoes,Footwear,65.0,5,325.0,UPI,Success,TXN900156,INR
+ORD100157,2024-02-06 03:10:51,Customer_157,customer157@example.com,Malaysia,744033510,"414 Main Street, Malaysia",Completed,P1006,Office Chair,Furniture,120.0,2,240.0,Debit Card,Success,TXN900157,AUD
+ORD100158,2024-06-27 09:44:21,Customer_158,customer158@example.com,Malaysia,495532087,"126 Main Street, Malaysia",Refunded,P1004,Cotton T-Shirt,Apparel,15.25,3,45.75,Credit Card,Pending,TXN900158,SGD
+ORD100159,2024-02-25 11:21:13,Customer_159,customer159example.com,India,7055126593,"109 Main Street, India",Pending,P1008,Backpack,Accessories,34.4,3,103.2,Wallet,Pending,TXN900159,USD
+ORD100160,2024-11-19 02:44:44,Customer_160,customer160@example.com,UK,9413935721,"45 Main Street, UK",Refunded,P1002,Bluetooth Speaker,Electronics,49.5,5,247.5,Debit Card,Failed,TXN900160,INR
+ORD100161,2024-12-01 01:04:36,Customer_161,customer161@example.com,UK,0822481301,"494 Main Street, UK",Refunded,P1001,Wireless Mouse,Electronics,25.99,1,25.99,Wallet,Pending,TXN900161,SGD
+ORD100162,2024-02-30 10:00:00,Customer_162,customer162@example.com,India,14744658,"166 Main Street, India",Completed,P1008,Backpack,Accessories,34.4,1,34.4,Net Banking,Failed,TXN900162,AUD
+ORD100163,2024-05-08 03:11:06,Customer_163,customer163@example.com,UK,3744406389,"488 Main Street, UK",Pending,P1005,Yoga Mat,Fitness,22.75,4,91.0,PayPal,Failed,TXN900163,SGD
+ORD100164,2024-11-08 15:58:03,Customer_164,customer164@example.com,India,8548996610,"45 Main Street, India",Pending,P1001,Wireless Mouse,Electronics,25.99,4,103.96,Net Banking,Success,TXN900164,USD
+ORD100165,2024-12-13 23:43:34,Customer_165,customer165@example.com,India,0923137155,"243 Main Street, India",Pending,P1003,Running Shoes,Footwear,65.0,3,195.0,Net Banking,Success,TXN900165,USD
+ORD100166,2024-11-19 18:50:28,Customer_166,customer166@example.com,India,7258235422,"319 Main Street, India",Cancelled,P1007,Coffee Maker,Appliances,89.99,3,269.97,Net Banking,Failed,TXN900166,USD
+ORD100167,2024-10-04 18:56:09,Customer_167,customer167@example.com,Australia,962855299,"472 Main Street, Australia",Failed,P1004,Cotton T-Shirt,Apparel,15.25,4,61.0,Wallet,Pending,TXN900167,GBP
+ORD100168,2024-04-09 05:56:10,Customer_168,customer168@example.com,Singapore,18881128085,"144 Main Street, Singapore",Completed,P1008,Backpack,Accessories,34.4,4,137.6,Debit Card,Pending,TXN900168,AUD
+ORD100169,2024-09-17 00:05:39,Customer_169,customer169@example.com,Malaysia,42002768453,"153 Main Street, Malaysia",Pending,P1003,Running Shoes,Footwear,65.0,3,195.0,Wallet,Pending,TXN900169,INR
+ORD100170,2024-05-11 06:47:43,Customer_170,customer170@example.com,Malaysia,981033229,"247 Main Street, Malaysia",Refunded,P1005,Yoga Mat,Fitness,22.75,1,22.75,PayPal,Pending,TXN900170,SGD
+ORD100171,13-13-2024,Customer_171,customer171example.com,USA,7119640538,"355 Main Street, USA",Cancelled,P1005,Yoga Mat,Fitness,22.75,2,45.5,Net Banking,Pending,TXN900171,MYR
+ORD100172,2024-01-18 09:59:11,Customer_172,customer172@example.com,USA,9269533527,"47 Main Street, USA",Completed,P1002,Bluetooth Speaker,Electronics,49.5,5,247.5,Credit Card,Failed,TXN900172,USD
+ORD100173,2024-04-23 14:29:58,Customer_173,customer173@example.com,Singapore,76867129,"317 Main Street, Singapore",Completed,P1009,Smart Watch,Electronics,150.0,1,150.0,PayPal,Pending,TXN900173,GBP
+ORD100174,2024-10-23 05:23:46,Customer_174,customer174@example.com,Australia,192209927,"222 Main Street, Australia",Pending,P1002,Bluetooth Speaker,Electronics,49.5,5,247.5,Credit Card,Failed,TXN900174,SGD
+ORD100175,2024-11-28 03:39:26,Customer_175,customer175example.com,UK,4512991340,"223 Main Street, UK",Refunded,P1004,Cotton T-Shirt,Apparel,15.25,1,15.25,Cash on Delivery,Failed,TXN900175,AUD
+ORD100176,not-a-date,Customer_176,customer176@example.com,Singapore,71093690,"181 Main Street, Singapore",Completed,P1003,Running Shoes,Footwear,65.0,3,195.0,PayPal,Failed,TXN900176,MYR
+ORD100177,2024-07-02 04:26:58,Customer_177,customer177@example.com,Malaysia,268491762,"103 Main Street, Malaysia",Failed,P1007,Coffee Maker,Appliances,89.99,3,269.97,Cash on Delivery,Success,TXN900177,SGD
+ORD100178,2024-01-24 03:35:26,Customer_178,customer178@example.com,Singapore,41062857,"113 Main Street, Singapore",Cancelled,P1007,Coffee Maker,Appliances,89.99,3,269.97,Cash on Delivery,Success,TXN900178,USD
+ORD100179,2024-05-07 17:46:27,Customer_179,customer179@example.com,Singapore,25518416,"428 Main Street, Singapore",Cancelled,P1008,Backpack,Accessories,34.4,5,172.0,Credit Card,Failed,TXN900179,AUD
+ORD100180,2024-11-12 06:01:58,Customer_180,customer180@example.com,Malaysia,621885643,"65 Main Street, Malaysia",Cancelled,P1004,Cotton T-Shirt,Apparel,15.25,2,30.5,Net Banking,Failed,TXN900180,SGD
+ORD100181,2024-07-19 04:38:28,Customer_181,customer181@example.com,Singapore,15330875,"162 Main Street, Singapore",Refunded,P1010,Desk Lamp,Furniture,18.6,1,18.6,Wallet,Pending,TXN900181,USD
+ORD100182,2024-07-21 10:12:52,Customer_182,customer182@example.com,India,1208277896,"90 Main Street, India",Refunded,P1009,Smart Watch,Electronics,150.0,1,150.0,Net Banking,Success,TXN900182,GBP
+ORD100183,2024-10-14 23:15:04,Customer_183,customer183@example.com,Malaysia,819195478,"246 Main Street, Malaysia",Failed,P1009,Smart Watch,Electronics,150.0,1,150.0,Cash on Delivery,Pending,TXN900183,AUD
+ORD100184,2024-04-21 22:41:43,Customer_184,customer184@example.com,Australia,842236094,"20 Main Street, Australia",Cancelled,P1005,Yoga Mat,Fitness,22.75,3,68.25,PayPal,Pending,TXN900184,INR
+ORD100185,2024-07-01 12:59:38,Customer_185,customer185@example.com,India,7410092559,"409 Main Street, India",Pending,P1004,Cotton T-Shirt,Apparel,15.25,4,61.0,Cash on Delivery,Pending,TXN900185,MYR
+ORD100186,2024-12-04 00:43:16,Customer_186,customer186@example.com,Australia,442319971,"455 Main Street, Australia",Failed,P1004,Cotton T-Shirt,Apparel,15.25,3,45.75,Net Banking,Pending,TXN900186,SGD
+ORD100187,2024-08-21 07:07:15,Customer_187,customer187@example.com,UK,7877606146,"474 Main Street, UK",Completed,P1010,Desk Lamp,Furniture,18.6,2,37.2,UPI,Failed,TXN900187,GBP
+ORD100188,not-a-date,Customer_188,customer188@example.com,Australia,769891113,"382 Main Street, Australia",Pending,P1008,Backpack,Accessories,34.4,5,172.0,Wallet,Failed,TXN900188,USD
+ORD100189,2024-10-05 06:21:21,Customer_189,customer189example.com,Malaysia,6844379060,"38 Main Street, Malaysia",Refunded,P1010,Desk Lamp,Furniture,18.6,1,18.6,Cash on Delivery,Success,TXN900189,AUD
+ORD100190,2024-08-27 02:16:23,Customer_190,customer190@example.com,USA,0261072140,"384 Main Street, USA",Pending,P1005,Yoga Mat,Fitness,22.75,2,45.5,UPI,Pending,TXN900190,MYR
+ORD100191,2024-12-24 19:23:17,Customer_191,customer191@example.com,Malaysia,008176129,"204 Main Street, Malaysia",Refunded,P1006,Office Chair,Furniture,120.0,5,600.0,Debit Card,Pending,TXN900191,GBP
+ORD100192,2024-03-09 10:20:52,Customer_192,customer192@example.com,Malaysia,862052700,"332 Main Street, Malaysia",Pending,P1002,Bluetooth Speaker,Electronics,49.5,5,247.5,Credit Card,Failed,TXN900192,SGD
+ORD100193,2024-10-04 20:14:57,Customer_193,customer193@example.com,Australia,438285329,"360 Main Street, Australia",Pending,P1009,Smart Watch,Electronics,150.0,4,600.0,UPI,Failed,TXN900193,USD
+ORD100194,2024-09-02 11:28:11,Customer_194,customer194@example.com,Singapore,64817946,"388 Main Street, Singapore",Refunded,P1007,Coffee Maker,Appliances,89.99,3,269.97,Wallet,Success,TXN900194,GBP
+ORD100195,2024-01-11 06:41:44,Customer_195,customer195@example.com,Australia,010780244,"371 Main Street, Australia",Failed,P1001,Wireless Mouse,Electronics,25.99,5,129.95,Wallet,Pending,TXN900195,USD
+ORD100196,2024-09-22 10:21:09,Customer_196,customer196@example.com,Malaysia,135230320,"367 Main Street, Malaysia",Failed,P1001,Wireless Mouse,Electronics,25.99,1,25.99,Cash on Delivery,Pending,TXN900196,MYR
+ORD100197,2024-03-15 15:40:11,Customer_197,customer197@example.com,USA,2901318215,"492 Main Street, USA",Cancelled,P1004,Cotton T-Shirt,Apparel,15.25,5,76.25,UPI,Pending,TXN900197,AUD
+ORD100198,2024-08-06 11:41:29,Customer_198,customer198@example.com,UK,7805461939,"207 Main Street, UK",Completed,P1001,Wireless Mouse,Electronics,25.99,4,103.96,Credit Card,Failed,TXN900198,SGD
+ORD100199,2024-05-02 22:10:54,Customer_199,customer199@example.com,Australia,782300673,"360 Main Street, Australia",Completed,P1001,Wireless Mouse,Electronics,25.99,1,25.99,Wallet,Failed,TXN900199,SGD
+ORD100200,2024-08-01 11:12:00,Customer_200,customer200example.com,Australia,025074382,"279 Main Street, Australia",Refunded,P1006,Office Chair,Furniture,120.0,3,360.0,Debit Card,Pending,TXN900200,GBP
+ORD100201,,Customer_201,customer201@example.com,India,2182698256,"294 Main Street, India",Refunded,P1002,Bluetooth Speaker,Electronics,49.5,2,99.0,Credit Card,Success,TXN900201,INR
+ORD100202,2024-11-09 23:50:26,Customer_202,customer202@example.com,UK,1620804626,"230 Main Street, UK",Refunded,P1008,Backpack,Accessories,34.4,3,103.2,Cash on Delivery,Success,TXN900202,AUD
+ORD100203,2024-01-28 19:04:38,Customer_203,customer203@example.com,India,1353959648,"105 Main Street, India",Refunded,P1003,Running Shoes,Footwear,65.0,5,325.0,Wallet,Pending,TXN900203,SGD
+ORD100204,2024-04-24 05:28:43,Customer_204,customer204@example.com,Malaysia,084002835,"308 Main Street, Malaysia",Pending,P1006,Office Chair,Furniture,120.0,1,120.0,Cash on Delivery,Pending,TXN900204,USD
+ORD100205,2024-07-22 21:54:43,Customer_205,customer205@example.com,USA,9772187046,"483 Main Street, USA",Refunded,P1001,Wireless Mouse,Electronics,25.99,1,25.99,Wallet,Success,TXN900205,AUD
+ORD100206,2024-09-19 19:48:46,Customer_206,customer206@example.com,USA,8791266868,"168 Main Street, USA",Refunded,P1008,Backpack,Accessories,34.4,3,103.2,UPI,Failed,TXN900206,USD
+ORD100207,2024-09-28 11:34:46,Customer_207,customer207@example.com,India,5150194512,"95 Main Street, India",Cancelled,P1002,Bluetooth Speaker,Electronics,49.5,2,99.0,Debit Card,Failed,TXN900207,AUD
+ORD100208,2024-12-25 22:37:24,Customer_208,customer208@example.com,UK,1408374164,"73 Main Street, UK",Completed,P1006,Office Chair,Furniture,120.0,4,480.0,Credit Card,Failed,TXN900208,USD
+ORD100209,2024-01-22 05:02:58,Customer_209,customer209@example.com,Australia,148854287,"465 Main Street, Australia",Pending,P1010,Desk Lamp,Furniture,18.6,5,93.0,Credit Card,Pending,TXN900209,USD
+ORD100210,2024-07-04 19:07:59,Customer_210,customer210@example.com,Australia,028153666,"329 Main Street, Australia",Cancelled,P1008,Backpack,Accessories,34.4,4,137.6,Cash on Delivery,Success,TXN900210,USD
+ORD100211,2024-03-09 14:49:38,Customer_211,customer211@example.com,Singapore,19193574,"283 Main Street, Singapore",Pending,P1010,Desk Lamp,Furniture,18.6,1,18.6,PayPal,Success,TXN900211,AUD
+ORD100212,2024-06-05 21:36:03,Customer_212,customer212@example.com,Singapore,71066149,"420 Main Street, Singapore",Pending,P1010,Desk Lamp,Furniture,18.6,3,55.8,UPI,Success,TXN900212,MYR
+ORD100213,2024-04-13 10:33:20,Customer_213,customer213@example.com,Malaysia,818867235,"493 Main Street, Malaysia",Pending,P1001,Wireless Mouse,Electronics,25.99,3,77.97,Net Banking,Failed,TXN900213,INR
+ORD100214,2024-06-10 22:10:15,Customer_214,customer214@example.com,USA,8880336035,"60 Main Street, USA",Failed,P1010,Desk Lamp,Furniture,18.6,5,93.0,Net Banking,Success,TXN900214,MYR
+ORD100215,2024-05-03 11:23:25,Customer_215,customer215example.com,UK,0978100631,"122 Main Street, UK",Completed,P1002,Bluetooth Speaker,Electronics,49.5,1,49.5,Debit Card,Pending,TXN900215,USD
+ORD100216,2024-10-11 16:28:09,Customer_216,customer216@example.com,India,9957351230498,"434 Main Street, India",Failed,P1004,Cotton T-Shirt,Apparel,15.25,4,61.0,UPI,Pending,TXN900216,AUD
+ORD100217,,Customer_217,customer217@example.com,UK,5645224732,"237 Main Street, UK",Cancelled,P1003,Running Shoes,Footwear,65.0,5,325.0,Net Banking,Success,TXN900217,GBP
+ORD100218,2024-02-23 19:05:49,Customer_218,customer218@example.com,India,8628854085,"175 Main Street, India",Refunded,P1010,Desk Lamp,Furniture,18.6,5,93.0,Wallet,Failed,TXN900218,AUD
+ORD100219,2024-03-25 03:19:38,Customer_219,customer219@example.com,UK,1529160321,"258 Main Street, UK",Pending,P1002,Bluetooth Speaker,Electronics,49.5,3,148.5,Net Banking,Pending,TXN900219,INR
+ORD100220,2024-08-01 03:31:23,Customer_220,customer220@example.com,Malaysia,271134166,"387 Main Street, Malaysia",Failed,P1001,Wireless Mouse,Electronics,25.99,4,103.96,Wallet,Success,TXN900220,INR

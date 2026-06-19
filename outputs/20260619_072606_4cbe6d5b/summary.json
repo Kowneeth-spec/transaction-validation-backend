@@ -1,0 +1,25 @@
+{
+  "session_id": "20260619_072606_4cbe6d5b",
+  "schema": "order",
+  "total_records": 41,
+  "valid_records": 37,
+  "invalid_records": 4,
+  "duplicate_records": 2,
+  "validation_rate": 90.24,
+  "validation_duration_s": 0.021,
+  "original_filename": "test_orders.csv",
+  "generated_at": "2026-06-19T07:26:06.610521+00:00",
+  "session_files": {
+    "cleaned": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_072606_4cbe6d5b\\cleaned_output.csv",
+    "error_report": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_072606_4cbe6d5b\\error_report.csv",
+    "chunks_zip": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_072606_4cbe6d5b\\chunks.zip",
+    "validation_report": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_072606_4cbe6d5b\\validation_report.csv"
+  },
+  "downloads": {
+    "original": "/download/original",
+    "cleaned": "/download/cleaned",
+    "validation_report": "/download/validation-report",
+    "error_report": "/download/error-report",
+    "chunks": "/download/chunks"
+  }
+}

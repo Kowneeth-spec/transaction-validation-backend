@@ -1,0 +1,7 @@
+﻿Row Number,Field Name,Error Type,Description
+2,order_id,Duplicate Record,Duplicate record found for order_id.
+4,order_status,Invalid Status,"order_status 'INVALID_STATUS' is not valid. Accepted: CANCELED, CANCELLED, COMPLETED, CONFIRMED, DELIVERED, FAILED, HOLD, PENDING, PROCESSING, REFUNDED, RETURNED, SHIPPED."
+4,order_total,Invalid Amount,order_total must be greater than 0; got -50.0.
+4,order_date,Invalid Date,"order_date '2024-02-30' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+6,order_total,Invalid Amount,order_total must be greater than 0; got 0.0.
+7,order_id,Duplicate Record,Duplicate record found for order_id.

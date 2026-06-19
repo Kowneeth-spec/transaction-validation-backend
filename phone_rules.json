@@ -1,0 +1,23 @@
+{
+  "_comment": "Country-driven phone number validation rules. 'length' can be a single integer or a list of accepted lengths. Edit this file to add or update countries without touching code.",
+  "India":        { "country_code": "+91", "length": 10 },
+  "Singapore":    { "country_code": "+65", "length": 8  },
+  "USA":          { "country_code": "+1",  "length": 10 },
+  "UK":           { "country_code": "+44", "length": [10, 11] },
+  "Canada":       { "country_code": "+1",  "length": 10 },
+  "Australia":    { "country_code": "+61", "length": 9  },
+  "Germany":      { "country_code": "+49", "length": [10, 11] },
+  "France":       { "country_code": "+33", "length": 9  },
+  "Japan":        { "country_code": "+81", "length": 10 },
+  "China":        { "country_code": "+86", "length": 11 },
+  "Brazil":       { "country_code": "+55", "length": [10, 11] },
+  "South Africa": { "country_code": "+27", "length": 9  },
+  "UAE":          { "country_code": "+971","length": 9  },
+  "Malaysia":     { "country_code": "+60", "length": [9, 10] },
+  "Philippines":  { "country_code": "+63", "length": 10 },
+  "Indonesia":    { "country_code": "+62", "length": [9, 10, 11] },
+  "Thailand":     { "country_code": "+66", "length": 9  },
+  "Vietnam":      { "country_code": "+84", "length": 9  },
+  "New Zealand":  { "country_code": "+64", "length": [8, 9] },
+  "Mexico":       { "country_code": "+52", "length": 10 }
+}

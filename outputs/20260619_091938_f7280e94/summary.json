@@ -1,0 +1,29 @@
+{
+  "session_id": "20260619_091938_f7280e94",
+  "schema": "transaction",
+  "total_records": 220,
+  "valid_records": 208,
+  "invalid_records": 12,
+  "duplicate_records": 0,
+  "missing_records": 0,
+  "violation_records": 12,
+  "validation_rate": 94.55,
+  "validation_duration_s": 0.042,
+  "original_filename": "sample_transaction_data.csv",
+  "generated_at": "2026-06-19T09:19:38.671144+00:00",
+  "session_files": {
+    "cleaned": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_091938_f7280e94\\cleaned_output.csv",
+    "invalid_records": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_091938_f7280e94\\invalid_records.csv",
+    "error_report": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_091938_f7280e94\\error_report.csv",
+    "chunks_zip": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_091938_f7280e94\\chunks.zip",
+    "validation_report": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_091938_f7280e94\\validation_report.xlsx"
+  },
+  "downloads": {
+    "original": "/download/original",
+    "cleaned": "/download/cleaned",
+    "invalid_records": "/download/invalid-records",
+    "validation_report": "/download/validation-report",
+    "error_report": "/download/error-report",
+    "chunks": "/download/chunks"
+  }
+}

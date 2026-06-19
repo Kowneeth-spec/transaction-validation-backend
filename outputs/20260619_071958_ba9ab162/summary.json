@@ -1,0 +1,25 @@
+{
+  "session_id": "20260619_071958_ba9ab162",
+  "schema": "transaction",
+  "total_records": 220,
+  "valid_records": 208,
+  "invalid_records": 12,
+  "duplicate_records": 0,
+  "validation_rate": 94.55,
+  "validation_duration_s": 0.035,
+  "original_filename": "sample_transaction_data.csv",
+  "generated_at": "2026-06-19T07:19:58.776569+00:00",
+  "session_files": {
+    "cleaned": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_071958_ba9ab162\\cleaned_output.csv",
+    "error_report": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_071958_ba9ab162\\error_report.csv",
+    "chunks_zip": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_071958_ba9ab162\\chunks.zip",
+    "validation_report": "C:\\Users\\kowne\\OneDrive\\Document\\xeno\\transaction-validation-platform\\backend\\outputs\\20260619_071958_ba9ab162\\validation_report.csv"
+  },
+  "downloads": {
+    "original": "/download/original",
+    "cleaned": "/download/cleaned",
+    "validation_report": "/download/validation-report",
+    "error_report": "/download/error-report",
+    "chunks": "/download/chunks"
+  }
+}

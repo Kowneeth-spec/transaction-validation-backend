@@ -1,0 +1,13 @@
+﻿Row Number,Field Name,Error Type,Description
+5,orderdate,Invalid Date,"orderdate 'not-a-date' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+44,orderdate,Invalid Date,"orderdate 'not-a-date' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+85,orderdate,Invalid Date,"orderdate '2024-02-30 10:00:00' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+99,orderdate,Invalid Date,"orderdate '13-13-2024' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+133,orderdate,Invalid Date,"orderdate '2024-02-30 10:00:00' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+135,orderdate,Invalid Date,"orderdate '2024-02-30 10:00:00' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+140,orderdate,Invalid Date,"orderdate '2024-02-30 10:00:00' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+147,orderdate,Invalid Date,"orderdate '2024-02-30 10:00:00' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+163,orderdate,Invalid Date,"orderdate '2024-02-30 10:00:00' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+172,orderdate,Invalid Date,"orderdate '13-13-2024' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+177,orderdate,Invalid Date,"orderdate 'not-a-date' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."
+189,orderdate,Invalid Date,"orderdate 'not-a-date' is not a recognised date/datetime. Accepted: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD HH:MM:SS, etc."

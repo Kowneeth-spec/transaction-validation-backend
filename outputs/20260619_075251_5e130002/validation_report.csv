@@ -1,0 +1,11 @@
+﻿Metric,Value
+Session ID,20260619_075251_5e130002
+Generated At,2026-06-19T07:52:51.980845+00:00
+Source File,sample_transaction_data.csv
+Schema,transaction
+Total Records,220
+Valid Records,208
+Invalid Records,12
+Duplicate Records,0
+Validation Rate,94.55%
+Duration (s),0.044
